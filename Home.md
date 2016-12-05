@@ -23,5 +23,5 @@ We are iterating on the Jewelbots API and adding more functionality constantly. 
   - flash
   - setLight
 * Buzzer
-  -longBuzz
-  -shortBuzz
+  - longBuzz
+  - shortBuzz

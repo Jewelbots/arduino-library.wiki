@@ -15,6 +15,4 @@ We are iterating on the Jewelbots API and adding more functionality constantly. 
 
 * [Leds](https://github.com/Jewelbots/arduino-library/wiki/Leds)
 * [Led Animations](https://github.com/Jewelbots/arduino-library/wiki/LED-Animations)
-* Buzzer
-  - longBuzz
-  - shortBuzz
+* [Buzzer](https://github.com/Jewelbots/arduino-library/wiki/Buzzer)

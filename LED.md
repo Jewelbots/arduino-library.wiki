@@ -21,7 +21,7 @@ LED led;
 
 * **.turnOn(LED_Pos led, ColorLabel color)**
 
-  This method turns on a single LED of the Jewelbot.
+  This function turns on a single LED of the Jewelbot.
 
   ```js
   LED led;
@@ -29,7 +29,7 @@ LED led;
   ```
 * **.turnOff(LED_Pos led)**
 
-  This method turns off a single LED of the Jewelbot.
+  This function turns off a single LED of the Jewelbot.
 
   ```js
   LED led;
@@ -37,7 +37,7 @@ LED led;
   ```
 * **.flash(LED_Pos led, ColorLabel color, uint8_t milliseconds)**
 
-  This method turns on the LED for a set amount of time and then turns off.
+  This function turns on the LED for a set amount of time and then turns off.
 
   ```js
   LED led;

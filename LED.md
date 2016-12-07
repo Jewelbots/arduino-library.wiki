@@ -14,8 +14,7 @@ LED led;
 
 | Property   | Type   | Value/Description |
 | :---:      |:---:   |     :---:         |
-| LED_Pos    | number | Digital Pin. The Number address of the pin the led is attached to.   
-SE = 0, SW = 1, NW = 2, NE = 3|
+| LED_Pos    | number | Digital Pin. The Number address of the pin the led is attached to. SE=0, SW=1, NW=2, NE=3|
 | ColorLabel | char   | Preset RGB values. RED, GREEN, BLUE, YELLOW, MAGENTA, CYAN, WHITE   |
 
 ## **API**

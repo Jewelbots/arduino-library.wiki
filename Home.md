@@ -14,7 +14,7 @@ There are few ways to code locally for the Jewelbots library.
 We are iterating on the Jewelbots API and adding more functionality constantly. Stay tuned for updates.  
 
 * [Leds](https://github.com/Jewelbots/arduino-library/wiki/LED)
-* Led Animations 
+* [Led Animations](https://github.com/Jewelbots/arduino-library/wiki/LED-Animations)
 * Buzzer
   - longBuzz
   - shortBuzz

@@ -13,15 +13,8 @@ There are few ways to code locally for the Jewelbots library.
 
 We are iterating on the Jewelbots API and adding more functionality constantly. Stay tuned for updates.  
 
-* LEDs 
-  - breathe_single_color
-  - jewelbots_logo
-  - rainbows
-  - on (deprecating) 
-  - turnOn
-  - turnOff
-  - flash
-  - setLight
+* [Leds](https://github.com/Jewelbots/arduino-library/wiki/LED)
+* Led Animations 
 * Buzzer
   - longBuzz
   - shortBuzz

@@ -9,7 +9,7 @@ There are few ways to code locally for the Jewelbots library.
 * [These instructions](http://alpha.jewelbots.com/t/contributing-to-arduino-library/168) from @gblock 
 * For standards and suggestions, you can take a look at this on boarding doc from @smdavison
 
-## API
+## Documentation
 
 We are iterating on the Jewelbots API and adding more functionality constantly. Stay tuned for updates.  
 

@@ -1,7 +1,7 @@
 The `LED `class constructs objects that represent a single LED attached to the physical Jewelbot. There are 4 LEDs total that are connected to the Jewelbot.
 
 See Also:
-* Led Animations
+* [Led Animations](https://github.com/Jewelbots/arduino-library/wiki/LED-Animations)
 
 ## **COMPONENT INTIALIZATION**
 

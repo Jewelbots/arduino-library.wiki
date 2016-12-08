@@ -33,7 +33,7 @@ LED led;
 
   ```js
   LED led;
-  led.turnOn(0);
+  led.turnOff(0);
   ```
 * **.flash(LED_Pos led, ColorLabel color, uint8_t milliseconds)**
 

@@ -13,7 +13,7 @@ See Also:
 ```js
 // To use the Magic Button in Arduino,
 // use the following functions to define what happens
-extern "C" {
+
   void button_press(void){
     // Define what happens when the Magic Button is pressed quickly
     // (when the Jewelbot is not plugged into power)
@@ -26,7 +26,7 @@ extern "C" {
     // Define what happens when the Magic Button is pressed quickly
     // (when the Jewelbot is plugged into power)
   }
-}
+
 ```
 
 
@@ -34,31 +34,25 @@ extern "C" {
 * button_press(void)
   ```js
   LED led;
-  
-  extern "C" {
     void button_press(void){
-      led.turnOn(2, GREEN);
-  }
+      led.turnOn(NW, GREEN);
+   }
   ```
 
 * button_press_long(void)
   ```js
   LED led;
-  
-  extern "C" {
     void button_press_long(void){
-      led.turnOn(1, YELLOW);
-  }
+      led.turnOn(SE, YELLOW);
+    }
   ```
 
 * charging_button_press(void)
   ```js
   LED led;
-  
-  extern "C" {
     void charging_button_press(void){
-      led.turnOn(0, BLUE);
-  }
+      led.turnOn(NW, BLUE);
+    }
   ```
 
 

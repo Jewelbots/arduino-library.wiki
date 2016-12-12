@@ -14,7 +14,7 @@ LED led;
 
 | Property   | Type   | Value/Description |
 | :---:      |:---:   |     :---:         |
-| LED_Pos    | number | Digital Pin. The Number address of the pin the led is attached to. SE=0, SW=1, NW=2, NE=3|
+| LED_Pos    | number | Digital Pin. The Number address of the pin the led is attached to. The number address is referred to by cardinal directions SE=0, SW=1, NW=2, NE=3|
 | ColorLabel | char   | Preset RGB values. RED, GREEN, BLUE, YELLOW, MAGENTA, CYAN, WHITE   |
 
 ## **API**
@@ -25,7 +25,7 @@ LED led;
 
   ```js
   LED led;
-  led.turnOn(0, GREEN);
+  led.turnOn(SW, GREEN);
   ```
 * **.turnOff(LED_Pos led)**
 
@@ -33,7 +33,7 @@ LED led;
 
   ```js
   LED led;
-  led.turnOff(0);
+  led.turnOff(NE);
   ```
 * **.flash(LED_Pos led, ColorLabel color, uint8_t milliseconds)**
 
@@ -41,5 +41,5 @@ LED led;
 
   ```js
   LED led;
-  led.turnOn(0, BLUE, 1000);
+  led.turnOn(SE, BLUE, 1000);
   ```

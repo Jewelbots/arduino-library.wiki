@@ -17,6 +17,7 @@ LED led;
 | LED_Pos    | number | Digital Pin. The Number address of the pin the led is attached to. The number address is referred to by cardinal directions SE=0, SW=1, NW=2, NE=3|
 | ColorLabel | char   | Preset RGB values. RED, GREEN, BLUE, YELLOW, MAGENTA, CYAN, WHITE   |
 
+![LED_Pos Diagram](https://i.gyazo.com/d535253208cf9983bbaa350bd4d1410e.jpg)
 
 ## **API**
 

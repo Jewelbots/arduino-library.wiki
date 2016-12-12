@@ -39,9 +39,9 @@ LED led;
   ```
 * **.flash(LED_Pos led, ColorLabel color, uint8_t milliseconds)**
 
-  This function turns on the LED for a set amount of time and then turns off.
+  This function turns on the LED for a set amount of time and then turns on.
 
   ```js
   LED led;
-  led.turnOn(SE, BLUE, 1000);
+  led.flash(SE, BLUE, 1000);
   ```

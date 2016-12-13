@@ -13,7 +13,7 @@ There are few ways to code locally for the Jewelbots library.
 
 We are iterating on the Jewelbots API and adding more functionality constantly. Stay tuned for updates.  
 
-* [Leds](https://github.com/Jewelbots/arduino-library/wiki/Leds)
-* [Led Animations](https://github.com/Jewelbots/arduino-library/wiki/LED-Animations)
+* [LEDs](https://github.com/Jewelbots/arduino-library/wiki/Leds)
+* [LED Animations](https://github.com/Jewelbots/arduino-library/wiki/LED-Animations)
 * [Buzzer](https://github.com/Jewelbots/arduino-library/wiki/Buzzer)
 * [Magic Button](https://github.com/Jewelbots/arduino-library/wiki/Magic-Button-Functions)

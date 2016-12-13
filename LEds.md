@@ -21,27 +21,51 @@ LED led;
 
 ## **API**
 
-* **.turnOn(LED_Pos led, ColorLabel color)**
+* **.turn_on_single(LED_Pos led, ColorLabel color)**
 
   This function turns on a single LED of the Jewelbot.
 
   ```js
   LED led;
-  led.turnOn(SW, GREEN);
+  led.turn_on_single(SW, GREEN);
   ```
-* **.turnOff(LED_Pos led)**
+* **.turn_on_all(ColorLabel color)**
+
+  This function turns on all the LEDs of the Jewelbot.
+
+  ```js
+  LED led;
+  led.turn_on_all(GREEN);
+  ```
+* **.turn_off_single(LED_Pos led)**
 
   This function turns off a single LED of the Jewelbot.
 
   ```js
   LED led;
-  led.turnOff(NE);
+  led.turn_off_single(NE);
   ```
-* **.flash(LED_Pos led, ColorLabel color, uint8_t milliseconds)**
+* **.turn_off_all()**
+
+  This function turns off all the LED of the Jewelbot.
+
+  ```js
+  LED led;
+  led.turn_off_all();
+  ```
+* **.flash_single(LED_Pos led, ColorLabel color, uint8_t milliseconds)**
 
   This function turns on the LED for a set amount of time and then turns off.
 
   ```js
   LED led;
-  led.flash(SE, BLUE, 1000);
+  led.flash_single(SE, BLUE, 1000);
+  ```
+* **.flash_all(ColorLabel color, uint8_t milliseconds)**
+
+  This function turns all the LEDs for a set amount of time and then turns off.
+
+  ```js
+  LED led;
+  led.flash_all(BLUE, 1000);
   ```

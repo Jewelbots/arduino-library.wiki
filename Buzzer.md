@@ -9,19 +9,19 @@ Buzzer buzz;
 
 ## **API**
 
-* **.shortBuzz()**
+* **.short_buzz()**
 
   This function has your Jewelbot vibrate for a short amount of time.
 
   ```js
   Buzzer buzz;
-  buzz.shortBuzz();
+  buzz.short_buzz();
   ```
-* **.longBuzz()**
+* **.long_buzz()**
 
   This function has your Jewelbot vibrate for an extended amount of time.
 
   ```js
   Buzzer buzz;
-  buzz.longBuzz();
+  buzz.long_buzz();
   ```

@@ -47,7 +47,7 @@ LED led;
   ```
 * **.turn_off_all()**
 
-  This function turns off all the LED of the Jewelbot.
+  This function turns off all the LEDs of the Jewelbot.
 
   ```js
   LED led;
@@ -63,7 +63,7 @@ LED led;
   ```
 * **.flash_all(ColorLabel color, uint8_t milliseconds)**
 
-  This function turns all the LEDs for a set amount of time and then turns off.
+  This function turns all the LEDs for a set amount of time and then turns them off.
 
   ```js
   LED led;

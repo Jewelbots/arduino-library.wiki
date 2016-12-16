@@ -6,8 +6,8 @@ Contributors welcomed!
 
 There are few ways to code locally for the Jewelbots library. 
 * [This node package](https://www.npmjs.com/package/jewelbots-autodev#1-create-a-json-config-file-in-your-project-directorys-root-and-save-it-as-jbauto) by @noopkat 
+OR
 * [These instructions](http://alpha.jewelbots.com/t/contributing-to-arduino-library/168) from @gblock 
-* For standards and suggestions, you can take a look at this on boarding doc from @smdavison
 
 ## Documentation
 

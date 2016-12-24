@@ -1,6 +1,6 @@
 #Welcome to the Jewelbots Arduino Library wiki!
 
-Contributors welcomed! 
+Contributors welcomed! If you'd like to chat with us, you can join us on Slack [here](https://wt-sara-jewelbots-com-0.run.webtask.io/jewelbots-signup). 
 
 ## Getting Started
 

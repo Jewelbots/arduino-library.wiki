@@ -35,7 +35,7 @@ See Also:
   ```js
   LED led;
     void button_press(void){
-      led.turnOn(NW, GREEN);
+      led.turn_on_single(NW, GREEN);
    }
   ```
 
@@ -43,7 +43,7 @@ See Also:
   ```js
   LED led;
     void button_press_long(void){
-      led.turnOn(SE, YELLOW);
+      led.turn_on_single(SE, YELLOW);
     }
   ```
 
@@ -51,7 +51,7 @@ See Also:
   ```js
   LED led;
     void charging_button_press(void){
-      led.turnOn(NW, BLUE);
+      led.turn_on_single(NW, BLUE);
     }
   ```
 

@@ -51,7 +51,7 @@ Buzzer buzz;
   Buzzer buzz;
   buzz.extra_long_buzz();
   ```
-* **.long_buzz()**
+* **.really_long_buzz()**
 
   This function has your Jewelbot vibrate for a really long amount of time (1500 ms).
 

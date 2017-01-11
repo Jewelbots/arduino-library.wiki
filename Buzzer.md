@@ -59,3 +59,20 @@ Buzzer buzz;
   Buzzer buzz;
   buzz.really_long_buzz();
   ```
+
+* **.custom_buzz(uint8_t amplitude, uint32_t milliseconds)**
+
+  This function creates a custom buzz!
+ 
+  Amplitude is a measure of how strong the motor vibrates.   
+  Amplitude can be from 0 (no buzz) to 127 (max buzz).   
+  Jewelbots typically buzz right in the middle at an amplitude of 63 
+
+  Milliseconds is how long the motor will vibrate.   
+  Millisecond is measured in, you guessed it, milliseconds.   
+  40 ms is the minimum allowed and 2 s (2000 ms) is the max for longevity
+
+  ```js
+  Buzzer buzz;
+  buzz.custom_buzz(63, 500); //This will buzz at 50% strength for 1/2 second.
+  ```
